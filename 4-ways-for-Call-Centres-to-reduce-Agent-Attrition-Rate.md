@@ -1,3 +1,5 @@
+![call centre outsourcing services](https://www.go4customer.co.uk/images/slider-bnnr1.jpg)
+
 Nowadays, most of the business owners prefer call centre outsourcing services in order to make the customer base stronger. BPO organisations are also aware of this fact that, therefore, they keep pushing their limits so as to strengthen the quality of support services.
 As far as the quality of customer service interactions is concerned, support agents are the deciding factor. For the BPO companies, nothing is more awful than losing loyal customer service reps. Do you want to know the factors that elevate the agent attrition rate? Have a look at the below-given points:
 
